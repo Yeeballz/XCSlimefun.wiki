@@ -1,1 +1,0 @@
-Below this footer, you will have a full explanation on how to craft the items you desire
