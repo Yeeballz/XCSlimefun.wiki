@@ -1,18 +1,19 @@
 * Weapons
 * Useful Items
-* Foods
 * Basic Machines
-* Resources
 * Tools
-* Armor
-*Magical Armor
-Magical Items
-Magical Gadgets
-Talismans
-Technical Components
-Miscellaneous
-Energy & Electricity
-GPS
-Technical Gadgets
-Cargo Management
-Seasonal Categories
+* Resources
+* Food
+* Magical Items
+* Magical Armor
+* Technical Components
+* Miscellaneous Items
+* Armour
+* Tailsman (Tier I)
+* Magical Gadgets
+* Technical Gadgets
+* Ender Tailsman (Tier II)
+* Energy and Electricity
+* GPS-based Machines
+* Programmable Androids
+* Cargo Management
